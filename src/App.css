@@ -1,0 +1,163 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* Container */
+.container {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-3px);
+}
+
+/* Header */
+h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.8rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Input Field */
+.input-field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border: none;
+  border-radius: 12px;
+  background: #f1f5f9;
+  box-shadow: inset 2px 2px 6px #cbd5e1, inset -2px -2px 6px #ffffff;
+  margin-bottom: 1.2rem;
+  font-size: 1rem;
+  outline: none;
+}
+
+/* Checkbox Groups */
+.input-groups {
+  margin-bottom: 1.5rem;
+}
+
+.fields {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.fields input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #3b82f6;
+  margin-right: 0.8rem;
+}
+
+.fields label {
+  font-size: 1rem;
+  color: #334155;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgba(99, 102, 241, 0.3);
+  transition: all 0.3s ease;
+  margin-top: 0.6rem;
+}
+
+button:hover {
+  transform: scale(1.02);
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+}
+
+/* Output Field */
+.output-field {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+  background: rgba(255, 255, 255, 0.25);
+  padding: 0.6rem;
+  border-radius: 12px;
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.05),
+              inset -2px -2px 5px rgba(255, 255, 255, 0.4);
+}
+
+.output-field input {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: transparent;
+  color: #1f2937;
+  outline: none;
+}
+
+/* Copy button */
+.output-field button {
+  flex-shrink: 0;
+  width: auto;
+  padding: 0.6rem 1rem;
+  background: #10b981;
+  color: white;
+  font-weight: 500;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(16, 185, 129, 0.3);
+}
+
+.output-field button:hover {
+  background: #059669;
+}
+
+#err{
+    color: rgb(255, 15, 15);
+    display: block;
+    padding-bottom: 10px;
+}
+#err-2{
+    color: rgb(255, 15, 15);
+    display: block;
+
+}
+#cpy{
+    padding-top: 15px;
+    margin-left: 5px;
+    color:green;
+}
